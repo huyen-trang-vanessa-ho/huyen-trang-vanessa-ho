@@ -1,16 +1,28 @@
-## Hi there 👋
+# 👋 Hi, I'm Vanessa! (she/her)
 
-<!--
-**huyen-trang-vanessa-ho/huyen-trang-vanessa-ho** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Media Informatics Student | Frontend Enthusiast | Web Developer in the Making 💻✨**
 
-Here are some ideas to get you started:
+I am currently building my first web projects with **HTML, CSS, and JavaScript**, and continuously learning new technologies.  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 **Goal:** Create interactive, user-friendly, and visually appealing web applications.
+
+---
+
+## 🛠️ Skills & Tools
+
+**Frontend:**  
+HTML 🟧 | CSS 🟦 | JavaScript 🟨 | Responsive Design 📱  
+
+**Tools & Version Control:**  
+Git 🐙 | GitHub 🖤 | VS Code ⚡  
+
+**Learning:**  
+React ⚛️ | Node.js 🌐 | APIs 🔌  
+
+📫 **How to reach me:**
+
+LinkedIn: https://www.linkedin.com/in/huyen-trang-vanessa-ho/
+
+Email: vanessaho@t-online.de
+
+💡 I am open to internships, coding challenges, and collaborative projects!
